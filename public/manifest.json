@@ -1,0 +1,21 @@
+{
+  "short_name": "VarnamCafe",
+  "name": "Varnam Art Cafe Digital Menu",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/wFyV98Qj/495850489-17899056420192050-3587570085308188663-n.jpg",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/wFyV98Qj/495850489-17899056420192050-3587570085308188663-n.jpg",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d2691e", 
+  "description": "Scan and explore Varnam Art Cafe’s curated digital menu"
+}
